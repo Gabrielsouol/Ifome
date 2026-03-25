@@ -1,0 +1,7 @@
+PROBLEMAS DO SITE:
+
+-Conteúdo repetido
+-Css incompleto
+-Preços errados
+-Link quebrado
+-Menu confuso
